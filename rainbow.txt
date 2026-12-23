@@ -3,3 +3,5 @@ Orange is second color
 Yellow is third color
 Green
 Blue
+Indigo
+Violet
